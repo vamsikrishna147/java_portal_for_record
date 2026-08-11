@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced Java Programming Lab | Records</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar" aria-label="Lab navigation">
+        <div class="sidebar-inner">
+          <div class="brand">
+            <div class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="20" fill="#E11D2E" />
+                <circle cx="20" cy="20" r="11.5" fill="#06101F" />
+                <path
+                  d="M20 9.5V30.5M9.5 20H30.5M12.8 12.8L27.2 27.2M27.2 12.8L12.8 27.2"
+                  stroke="#F5F7FA"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                />
+                <circle cx="20" cy="20" r="3.25" fill="#F5F7FA" />
+              </svg>
+            </div>
+            <div class="brand-text">
+              <p class="brand-kicker">Lab Portal</p>
+              <h1>Adv Java Lab</h1>
+            </div>
+          </div>
+
+          <div class="nav-block">
+            <button
+              type="button"
+              class="week-btn"
+              id="introNavBtn"
+              data-section="introduction"
+              aria-current="false"
+            >
+              <span class="label">Introduction</span>
+              <span class="meta">notes</span>
+            </button>
+
+            <p class="nav-label nav-label-spaced" id="navLabel">Record Documents</p>
+            <nav class="week-nav" id="weekNav" aria-labelledby="navLabel"></nav>
+          </div>
+
+          <div class="sidebar-foot">
+            <p class="foot-label">Subject</p>
+            <p class="foot-title">Advanced Java Programming Lab</p>
+          </div>
+        </div>
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div class="topbar-copy">
+            <p class="eyebrow" id="pageEyebrow">Course Archive</p>
+            <h2 id="pageTitle">Select a week</h2>
+          </div>
+        </header>
+
+        <main class="content" id="weekPanel" aria-live="polite">
+          <div class="empty-state">
+            <div class="empty-glyph" aria-hidden="true"></div>
+            <h3>Choose a section from the sidebar</h3>
+            <p>Open Introduction for Advanced Java notes, or select a week to view lab records.</p>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <div class="viewer-overlay" id="viewerOverlay" hidden>
+      <div class="viewer" role="dialog" aria-modal="true" aria-labelledby="viewerTitle">
+        <div class="viewer-bar">
+          <h3 id="viewerTitle">Document</h3>
+          <button type="button" class="btn btn-ghost" id="closeViewer" aria-label="Close viewer">
+            Close
+          </button>
+        </div>
+        <iframe id="viewerFrame" title="Document preview"></iframe>
+      </div>
+    </div>
+
+    <script src="js/records.js"></script>
+    <script src="js/notes.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
